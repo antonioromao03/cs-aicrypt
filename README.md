@@ -1,0 +1,50 @@
+# AI-assisted cryptanalysis: notebook demos
+
+Python/Jupyter demos for my project on theme #22, "AI-assisted cryptanalysis", in
+Cryptography and Security (AGH University of Krakow, winter semester 2026/27,
+Prof. Marek R. Ogiela). The graded deliverable is a ~20-slide presentation; these
+notebooks produce the exhibits for its two demo slides.
+
+| Notebook | Slide | What it shows |
+| --- | --- | --- |
+| `notebooks/01_classical_cipher_id.ipynb` | 6 | A classifier that tells classical cipher types apart from ciphertext alone |
+| `notebooks/02_speck_neural_distinguisher.ipynb` | 10 | A reproduction of Gohr's (CRYPTO 2019) neural distinguisher for 5- and 6-round Speck32/64 |
+
+The survey outline, slide plan and references are in
+[`docs/survey-outline-and-references.md`](docs/survey-outline-and-references.md).
+
+## Setup
+
+Python 3.12 is recommended (3.10 to 3.13 work). Everything runs on a CPU.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .            # makes `import aicrypt` work from the notebooks
+python -m pytest            # checks Speck32/64 against its published test vector
+jupyter lab
+```
+
+On Google Colab, clone or upload the repo, then run
+`%pip install -r requirements.txt && %pip install -e .` in the first cell.
+
+## Layout
+
+```
+notebooks/   demo notebooks (one per demo)
+src/aicrypt/ reusable code: ciphers, data generation, seeding, paths
+tests/       quick checks for the code in src/
+data/        generated or downloaded data (not committed)
+models/      trained weights (not committed)
+figures/     saved exhibits used on the slides (committed)
+docs/        survey outline and references
+```
+
+## Reproducibility
+
+- Every notebook calls `aicrypt.set_seed(2026)` first and passes the returned
+  NumPy `Generator` to data generation.
+- Direct dependencies are pinned in `requirements.txt`.
+- Each exhibit is written to `figures/` as a PNG (and the numbers behind it as a
+  CSV), so the slides never depend on re-running a notebook.
