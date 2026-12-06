@@ -56,7 +56,7 @@ def download(book_id: int, raw_dir: Path = RAW) -> Path:
     if expected and actual != expected:
         warnings.warn(
             f"{path.name}: SHA-256 {actual[:12]}... differs from the pinned {expected[:12]}...; "
-            "Gutenberg may have edited the file, so results can differ slightly from ours.",
+            "Gutenberg may have edited the file, so results can differ slightly from those in figures/.",
             stacklevel=2,
         )
     return path

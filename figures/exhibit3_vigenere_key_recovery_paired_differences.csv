@@ -1,0 +1,17 @@
+length,comparison,diff_pp,ci_low_pp,ci_high_pp
+50,"ML (random forest + MLP)  minus  Classical, log-likelihood",1.276,-0.23815000000000003,2.8220999999999994
+50,"ML (random forest + MLP)  minus  Classical, chi-squared",3.0160000000000005,1.3552500000000003,4.67615
+50,"Classical, log-likelihood  minus  Classical, chi-squared",1.7399999999999998,1.1420000000000001,2.32405
+50,"ML (random forest + MLP), true length given  minus  Classical, log-likelihood, true length given",-0.4539999999999999,-1.0280500000000001,0.11804999999999988
+100,"ML (random forest + MLP)  minus  Classical, log-likelihood",-0.562,-2.18205,1.0697749999999957
+100,"ML (random forest + MLP)  minus  Classical, chi-squared",2.64,0.95295,4.368025
+100,"Classical, log-likelihood  minus  Classical, chi-squared",3.202,2.62275,3.79305
+100,"ML (random forest + MLP), true length given  minus  Classical, log-likelihood, true length given",-0.6550000000000001,-1.0090250000000003,-0.29795000000000027
+200,"ML (random forest + MLP)  minus  Classical, log-likelihood",-0.33549999999999996,-1.05655,0.3582874999999984
+200,"ML (random forest + MLP)  minus  Classical, chi-squared",1.2045,0.45492500000000013,1.9545125000000003
+200,"Classical, log-likelihood  minus  Classical, chi-squared",1.54,1.1954874999999998,1.8835125000000001
+200,"ML (random forest + MLP), true length given  minus  Classical, log-likelihood, true length given",-0.20499999999999993,-0.3915874999999999,-0.02048750000000001
+500,"ML (random forest + MLP)  minus  Classical, log-likelihood",-0.31340000000000007,-0.5110049999999999,-0.13759000000000005
+500,"ML (random forest + MLP)  minus  Classical, chi-squared",-0.2798,-0.48263999999999996,-0.10694000000000031
+500,"Classical, log-likelihood  minus  Classical, chi-squared",0.0336,0.0,0.07719999999999999
+500,"ML (random forest + MLP), true length given  minus  Classical, log-likelihood, true length given",-0.09479999999999998,-0.16361999999999996,-0.0336
