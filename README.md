@@ -50,7 +50,7 @@ The SHA-256 of each file as downloaded on 2026-12-06 is pinned in
 
 ```text
 notebooks/   demo notebooks (one per demo)
-src/aicrypt/ reusable code: ciphers, data generation, seeding, paths
+src/aicrypt/ reusable code: ciphers, corpus, data generation, features, seeding, paths
 tests/       quick checks for the code in src/
 data/        generated or downloaded data (not committed)
 models/      trained weights (not committed)
