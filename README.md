@@ -1,6 +1,6 @@
-# AI-assisted cryptanalysis: notebook demos
+# AI-Assisted Cryptanalysis: Notebook Demos
 
-Python/Jupyter demos for my project on theme #22, "AI-assisted cryptanalysis", in
+Python/Jupyter demos for my project on theme "AI-assisted cryptanalysis", in
 Cryptography and Security (AGH University of Krakow, winter semester 2026/27,
 Prof. Marek R. Ogiela). The graded deliverable is a ~20-slide presentation; these
 notebooks produce the exhibits for its two demo slides.
@@ -31,7 +31,7 @@ On Google Colab, clone or upload the repo, then run
 
 ## Layout
 
-```
+```text
 notebooks/   demo notebooks (one per demo)
 src/aicrypt/ reusable code: ciphers, data generation, seeding, paths
 tests/       quick checks for the code in src/

@@ -1,8 +1,8 @@
-# AI-assisted cryptanalysis: survey outline and references
+# AI-Assisted Cryptanalysis: Survey Outline and References
 
-Snapshot of the Claude Doc as of 3 December 2026. Edit the doc, not this file: https://claude.ai/artifact/Jbfgnr4Wh3KanmNM4SguqP
+Snapshot of the Claude Doc as of 3 December 2026. Edit the doc, not this file: <https://claude.ai/artifact/Jbfgnr4Wh3KanmNM4SguqP>
 
-## Framing: five areas, five different answers
+## Framing: Five Areas, Five Different Answers
 
 AI helps most where the target is already weak or where the attack hits an implementation; against full-strength AES, RSA, SHA-2/3 or ML-KEM it has broken nothing. The talk's thesis is that "AI-assisted cryptanalysis" is really five separate claims, and each needs its own verdict.
 
@@ -16,7 +16,7 @@ AI helps most where the target is already weak or where the attack hits an imple
 
 Each row becomes one part of the talk, and every number here is sourced in the reference list below.
 
-## Slide outline: 20 slides in seven parts
+## Slide Outline: 20 Slides in Seven Parts
 
 The talk runs 20 slides at about a minute each, with two slides per demo and two for the hype check; references go on backup slides after slide 20. Titles are written as claims so each slide states its point. "Topic N" refers to the numbered lecture topics in the syllabus.
 
@@ -43,7 +43,7 @@ The talk runs 20 slides at about a minute each, with two slides per demo and two
 | 19 | What AI can and cannot do, mapped to the course | Summary table of area, syllabus topic and verdict; one line on cognitive cryptography (topic 10) as AI building security rather than breaking it | Syllabus; Ogiela 2019 | W1 to W3, U1 |
 | 20 | Conclusions and outlook | Three takeaways: AI breaks implementations and weak or reduced designs, not the standards; side channels are where it matters now; LLM agents are becoming a code-audit and stress-test tool. Questions | | |
 
-## Annotated reference list
+## Annotated Reference List
 
 The list holds 48 sources, grouped like the talk. Each was checked against its publisher, ePrint, arXiv or official page on 3 December 2026; Alani 2012 is confirmed through three papers that cite it, and Ogiela 2019 is as listed in the syllabus. Preprints and vendor sources are marked.
 
@@ -130,11 +130,11 @@ The list holds 48 sources, grouped like the talk. Each was checked against its p
 | Course syllabus, Cryptography and Security, AGH 2026/27 | Project file | Lecture topics 1 to 10 and learning outcomes W1 to W3, U1 to U3 used for the course links | 3, 19 |
 | Cognitive Solutions for Security and Cryptography, M. R. Ogiela | Cognitive Systems Research 55, 258–261, 2019 (listed in the syllabus) | The lecturer's own framing of cognitive approaches in cryptography; read it before writing slide 19's closing line | 19 |
 
-## Demo hooks: what the notebook must produce
+## Demo Hooks: What the Notebook must Produce
 
 The notebook (step 2) needs five exhibits for slides 6 and 10, all runnable on a CPU or free Colab with fixed seeds, pinned dependencies and figures saved as files. Anything beyond these is optional.
 
-**Demo 1, classical ciphers (slide 6)**
+### Demo 1, classical ciphers (slide 6)
 
 - Data: public-domain English text, letters only; random keys for Caesar, Vigenère (key length 3 to 10), monoalphabetic substitution and columnar transposition; ciphertext lengths 50, 100, 200 and 500.
 - Model: a cipher-type classifier on engineered features (index of coincidence, letter-frequency profile, bigram statistics), following Focardi & Luccio and NCID; a small character CNN as a variant if time allows.
@@ -142,7 +142,7 @@ The notebook (step 2) needs five exhibits for slides 6 and 10, all runnable on a
 - Exhibit 2: confusion matrix at 100 characters.
 - Exhibit 3: a small table comparing an ML key predictor with a classical chi-squared solver on Vigenère keys, to test slide 7's claim that classical methods are already enough.
 
-**Demo 2, Gohr's Speck32/64 distinguisher (slide 10)**
+### Demo 2, Gohr's Speck32/64 distinguisher (slide 10)
 
 - Cipher: Speck32/64 in vectorised NumPy, checked against the published test vector (Gohr's speck.py includes the check).
 - Data: plaintext pairs with input difference (0x0040, 0x0000), labelled real or random as in Gohr's code.
@@ -152,17 +152,17 @@ The notebook (step 2) needs five exhibits for slides 6 and 10, all runnable on a
 - Exhibit 5: the training curve for one round count.
 - Framing for the slide: this reproduces a distinguisher, not the 11-round key recovery.
 
-**Optional: side-channel demo on ASCAD**
+### Optional: side-channel demo on ASCAD
 
 Only if time is left after demos 1 and 2: load the ASCAD fixed-key traces, train a small Zaid-style CNN and plot key rank against the number of attack traces. Check the download size first.
 
-## Open questions and caveats
+## Open Questions and Caveats
 
 Four things need your input before the slides are final; the rest are caveats to keep in mind when presenting.
 
-- [ ] Ask Prof. Ogiela for the presentation date and length; the plan assumes about 20 minutes for 20 slides.
-- [ ] Ask whether a references slide is enough or a written reference list is expected.
-- [ ] Confirm the demo scope: classical ciphers plus Gohr (recommended, CPU-friendly) or swap one for ASCAD.
+- [x] Ask Prof. Ogiela for the presentation date and length; the plan assumes about 20 minutes for 20 slides.
+- [x] Ask whether a references slide is enough or a written reference list is expected.
+- [x] Confirm the demo scope: classical ciphers plus Gohr (recommended, CPU-friendly) or swap one for ASCAD.
 - [ ] Check the lecture slides on cognitive cryptography before writing slide 19's closing line.
 
 Caveats: CryptanalysisBench and AICrypto are preprints, not peer reviewed. The AISLE counts are a vendor's claims, cross-checked against OpenSSL's own credits. The classical attack that beat Gohr's in time is cited through the 2026 survey only, because its reference entry could not be retrieved.

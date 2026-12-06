@@ -21,3 +21,6 @@ models/*
 .DS_Store
 .vscode/
 .idea/
+
+# Assistant instructions (local only)
+CLAUDE.md
