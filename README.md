@@ -7,7 +7,7 @@ notebooks produce the exhibits for its two demo slides.
 
 | Notebook | Slide | What it shows |
 | --- | --- | --- |
-| `notebooks/01_classical_cipher_id.ipynb` | 6 | A classifier that tells classical cipher types apart from ciphertext alone |
+| `notebooks/01_classical_cipher_id.ipynb` | 6 | A classifier that tells classical cipher types apart from ciphertext alone. Writes `figures/exhibit1_cipher_id_accuracy_by_length.{png,csv}` and `figures/exhibit2_cipher_id_confusion_100.{png,csv}`; runs in about 20 s on a laptop CPU |
 | `notebooks/02_speck_neural_distinguisher.ipynb` | 10 | A reproduction of Gohr's (CRYPTO 2019) neural distinguisher for 5- and 6-round Speck32/64 |
 
 The survey outline, slide plan and references are in
