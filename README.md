@@ -22,7 +22,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 pip install -e .            # makes `import aicrypt` work from the notebooks
-python -m pytest            # checks Speck32/64 against its published test vector
+python -m pytest            # checks every cipher against published test vectors
 jupyter lab
 ```
 
