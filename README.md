@@ -29,6 +29,23 @@ jupyter lab
 On Google Colab, clone or upload the repo, then run
 `%pip install -r requirements.txt && %pip install -e .` in the first cell.
 
+## Data
+
+Demo 1 encrypts windows of five public-domain novels from Project Gutenberg. On
+first use, `aicrypt.corpus` downloads them (about 4.6 MB) into `data/raw/`. The
+split is by whole book, so no test plaintext is seen in training:
+
+| Split | Gutenberg ID | Book |
+| --- | --- | --- |
+| train | 1342 | Jane Austen, *Pride and Prejudice* |
+| train | 2701 | Herman Melville, *Moby Dick* |
+| train | 98 | Charles Dickens, *A Tale of Two Cities* |
+| train | 1661 | Arthur Conan Doyle, *The Adventures of Sherlock Holmes* |
+| test | 84 | Mary Shelley, *Frankenstein* |
+
+The SHA-256 of each file as downloaded on 2026-12-06 is pinned in
+`src/aicrypt/corpus.py`; a warning appears if Gutenberg has since edited a file.
+
 ## Layout
 
 ```text
